@@ -96,7 +96,10 @@ body.noquery .rsub{display:none}
   background:linear-gradient(180deg,var(--cy),rgba(95,224,255,.08));box-shadow:0 0 10px rgba(95,224,255,.5)}
 .card .mid{flex:1;min-width:0}
 .card .pn{font-family:'PlexMono',monospace;font-size:15px;font-weight:600;letter-spacing:.2px;color:#EAF9FF;
-  direction:ltr;text-align:right;white-space:normal;overflow-wrap:anywhere;line-height:1.3}
+  direction:ltr;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:clip;
+  overflow-wrap:normal;word-break:normal;line-height:1.3}
+@media (max-width:389px){.card .pn{font-size:13.5px;letter-spacing:0}}
+@media (max-width:359px){.card .pn{font-size:12.5px;letter-spacing:0}.card .cap b{font-size:16px}.card .cap{min-width:54px}}
 .card .meta{display:flex;align-items:center;gap:7px;margin-top:6px;flex-wrap:wrap}
 .card .cap{text-align:center;min-width:62px}
 .card .cap b{display:block;font-size:17.5px;font-weight:900;color:#7FE6FF;direction:ltr;letter-spacing:.3px;text-shadow:0 0 12px rgba(95,224,255,.45)}
