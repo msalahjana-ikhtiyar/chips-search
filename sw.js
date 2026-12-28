@@ -1,5 +1,5 @@
 /* M.S — شرائح الذاكرة: service worker (أوفلاين) */
-const CACHE = 'chips-v1';
+const CACHE = 'chips-v2';
 const SHELL = [
   './', 'index.html', 'style.css', 'app.js', 'ocr.js',
   'omar.js', 'merged.js', 'omar.json', 'merged.json',
